@@ -1,0 +1,176 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #123;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.we{
+    text-align: center;
+    margin: 30px;
+}
+
+.we button{
+    padding: 8px;
+    border-radius: 8px;
+    background-color: gold;
+    border: 1px solid black;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.we h1{
+    font-size: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: gold;
+    margin: 20px;
+    width: auto;
+    border-radius: 15px;
+}
+.we p{
+    font-size: 25px;
+}
+
+.we strong{
+    color: gold;
+}
+
+.adham{
+    margin: 30px;
+    padding: 20px;
+    width: 900px;
+    border-radius:15px ;
+  
+}
+
+.adham img{
+    width: 300px;
+    height: 300px;
+}
+
+.adham h2{
+    color: gold;
+    margin: 15px;
+    text-align: right;
+    font-size: 40px;
+}
+.adham p{
+    font-size: 25px;
+}
+
+.adham strong{
+    color: gold;
+}
+
+h2{
+    text-align: center;
+    color: gold;
+    margin: 30px;
+    font-size: 30px;
+    
+}
+
+
+
+.content{
+    width: 1100px;
+    box-shadow: 0 0 12px 0 white;
+    gap: 25px;
+    margin: 30px;
+    padding: 30px;
+    margin-right: 180px;
+    border-radius: 15px;
+}
+
+.content h3{
+    color: gold;
+    margin: 20px;
+    font-size: 30px;
+}
+
+.img img{
+    border-radius: 20px;
+    margin-right: 350px;
+
+}
+
+
+
+.table-container {
+    width: 1000px;
+    height: 400px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+.table-container h3{
+    text-align: center;
+    color: gold;
+    margin: 40px;
+    font-size: 30px;
+}
+.platform-table {
+    width: 80%;
+    height: 200px;
+    background: #fff;
+    text-align: center;
+    margin-right: 50px;
+}
+
+.platform-table th {
+    background:gold;
+    color: black;
+    padding: 14px;
+    font-size: 16px;
+}
+
+.platform-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    color: #333;
+    font-size: 14px;
+}
+
+.platform-table td strong {
+    color:black;
+    font-size: 20px;
+}
+
+.footer {
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+.footer h2 {
+    color: gold;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.footer ul {
+    padding-right: 25px;
+    margin: 0;
+}
+
+.footer li {
+    color:white;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.footer a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+
